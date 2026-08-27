@@ -1,0 +1,3 @@
+When building your own solar powered repeater, the wattage of the solar panel matters. by my experience, a 3 watt panel will do okay to charge a single 1200 mAh battery. A 10 watt panel will do a 18000 mAh battery pack.
+
+All solar powered repeaters need a charge regulator. The regulator could be the one built into a LoRa module or it can be an external PCB. The job of the regulator is to maximize the charging capacity of the solar panel without over-charging the battery pack.
